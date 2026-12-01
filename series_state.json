@@ -1,9 +1,9 @@
 {
   "story_index": 4,
-  "part_num": 2,
+  "part_num": 3,
   "last_uploaded_story": "পাহাড়ি বাংলোর ১৩ নম্বর ঘর",
-  "last_uploaded_part": 1,
-  "updated_at": "2026-11-29T23:49:52Z",
+  "last_uploaded_part": 2,
+  "updated_at": "2026-12-01T08:33:28Z",
   "completed_episodes": [
     "mayajaal_p2",
     "mayajaal_p3",
@@ -20,6 +20,7 @@
     "meghna_ferry_p2",
     "meghna_ferry_p3",
     "meghna_ferry_p4",
-    "pahari_bungalow_p1"
+    "pahari_bungalow_p1",
+    "pahari_bungalow_p2"
   ]
 }
