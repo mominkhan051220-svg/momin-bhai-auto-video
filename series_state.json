@@ -1,9 +1,9 @@
 {
   "story_index": 5,
-  "part_num": 3,
+  "part_num": 4,
   "last_uploaded_story": "রহস্যময় প্রহর 6",
-  "last_uploaded_part": 2,
-  "updated_at": "2026-12-05T23:58:43Z",
+  "last_uploaded_part": 3,
+  "updated_at": "2026-12-07T00:04:44Z",
   "completed_episodes": [
     "mayajaal_p2",
     "mayajaal_p3",
@@ -25,6 +25,7 @@
     "pahari_bungalow_p3",
     "pahari_bungalow_p4",
     "mystery_series_6_p1",
-    "mystery_series_6_p2"
+    "mystery_series_6_p2",
+    "mystery_series_6_p3"
   ]
 }
