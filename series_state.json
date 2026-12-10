@@ -1,9 +1,9 @@
 {
   "story_index": 6,
-  "part_num": 2,
+  "part_num": 3,
   "last_uploaded_story": "রহস্যময় প্রহর 7",
-  "last_uploaded_part": 1,
-  "updated_at": "2026-12-09T03:23:29Z",
+  "last_uploaded_part": 2,
+  "updated_at": "2026-12-10T07:29:51Z",
   "completed_episodes": [
     "mayajaal_p2",
     "mayajaal_p3",
@@ -28,6 +28,7 @@
     "mystery_series_6_p2",
     "mystery_series_6_p3",
     "mystery_series_6_p4",
-    "mystery_series_7_p1"
+    "mystery_series_7_p1",
+    "mystery_series_7_p2"
   ]
 }
